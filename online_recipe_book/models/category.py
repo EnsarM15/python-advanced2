@@ -3,7 +3,13 @@ from pydantic import BaseModel
 
 
 
-class CategoryBase
-class CategoryCreate
-class CategoryResponse
-class Category
+class CategoryBase(BaseModel):
+    name:str
+
+class CategoryCreate(CategoryBase):
+    pass
+class CategoryResponse(BaseModel):
+    id:int
+    name:str
+class Category(CategoryBase):
+    id:int
