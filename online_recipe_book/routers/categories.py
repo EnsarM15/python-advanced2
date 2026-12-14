@@ -69,3 +69,5 @@ def delete_category(category_id: int):
     return {"detail": "Category deleted"}
 
 
+
+
